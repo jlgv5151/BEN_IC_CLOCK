@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "IC_CLOCK_LOGIC")
-		(date "2026-09-14")
-		(rev "0.1")
+		(date "2026-09-16")
+		(rev "0.21")
 		(comment 4 "JOSE GALAN")
 	)
 	(layers
@@ -138,7 +138,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0c5b2cd2-70f4-4092-bf39-a4966882fd95")
-		(at 156.275 95.585)
+		(at 77.04 72.4)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R15"
@@ -341,7 +341,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "10e3bc02-d348-4403-ba4a-adcb25b09455")
-		(at 135.185 119.885)
+		(at 55.95 96.7)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C3"
@@ -901,6 +901,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
+			(offset
+				(xyz 2.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3mm"
 		(locked yes)
@@ -1003,7 +1014,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "41912307-7c8e-4f5a-836b-b5377d66073b")
-		(at 141.735 115.835)
+		(at 62.5 92.65)
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, diameter=5mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm diameter 5mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C9"
@@ -2358,7 +2369,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "48b8739e-af39-4e77-9334-218abf954965")
-		(at 141.735 111.785)
+		(at 62.5 88.6)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C8"
@@ -2916,6 +2927,17 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
+			(offset
+				(xyz 2.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -3687,6 +3709,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 3.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "Package_DIP:DIP-14_W7.62mm"
 		(layer "F.Cu")
@@ -4049,7 +4082,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "700d8d5f-55f5-43d2-98ea-61a2b7415fb1")
-		(at 135.185 132.035)
+		(at 66.95 97.9)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C7"
@@ -4717,6 +4750,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 4 0 0.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "1_MY_LIBRARY:JST_XH_B4B-XH-AM_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -5128,6 +5172,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -5527,6 +5582,17 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
+			(offset
+				(xyz 2.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -5947,7 +6013,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8baa161d-28f7-4f10-8bd8-5bba5b57b0d8")
-		(at 156.275 103.685)
+		(at 77.04 80.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R17"
@@ -6655,6 +6721,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 3.8 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "Symbol:KiCad-Logo_5mm_SilkScreen"
 		(locked yes)
@@ -6985,7 +7062,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b42e22b0-fbad-4033-9da6-c68518955e75")
-		(at 156.275 91.535)
+		(at 77.04 68.35)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R14"
@@ -7777,6 +7854,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 3.65 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "1_MY_LIBRARY:JST_XH_B4B-XH-AM_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -8188,6 +8276,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
+			(offset
+				(xyz 4 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "Package_DIP:DIP-14_W7.62mm"
 		(layer "F.Cu")
@@ -8550,7 +8649,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "dc2af76a-2a0d-4d83-a4fa-e0fed84fdead")
-		(at 134.735 95.585)
+		(at 55.5 72.4)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
@@ -9111,7 +9210,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "f1df0fcb-5432-4fef-9cbb-a4d99b0fca78")
-		(at 135.185 115.835)
+		(at 55.95 92.65)
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C2"

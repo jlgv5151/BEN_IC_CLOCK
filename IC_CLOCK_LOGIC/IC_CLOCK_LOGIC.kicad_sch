@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "IC_CLOCK_LOGIC")
-		(date "2026-09-14")
-		(rev "0.2")
+		(date "2026-09-16")
+		(rev "0.21")
 		(comment 4 "JOSE GALAN")
 	)
 	(lib_symbols
