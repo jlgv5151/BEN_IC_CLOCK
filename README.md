@@ -1,12 +1,26 @@
-# BEN_IC_CLOCK
+## BEN_IC_CLOCK
 Following Ben Eater  IC Clock
 
 Please follow the project in his website https://eater.net
 He is providing a great kit for the project, with a series of videos with his magistral explanation.
 
+While I have been following his videos , I have been drawing the schematics in KiCad, at the moment he have not 
+Provided any squematics officially. So take the current design with e a grain of salt and test before you commit 
+To start building 
 
+## Electronics learning
 
-# IC Clock Module (PCB Version)
+I have been using his project to learn KiCad and electronics, some of the key elements of the learning experience are:
+- Building a simple linear power supply from 12 VAC transformer, using LM7805 and LM317
+- Be able to use the 60HZ or 50HZ from the AC line to create a 1 HZ square signal.
+- Use the LM339 to get a signal without noise using hysteresis.
+- How to use RC network.
+- How to use a resistor divider.
+- How to use the counters.
+- How to use the 7 segment display and the controller.
+- How to use a bottom de-bouncer using a comparator.
+
+## IC Clock (PCB Version)
 
 A Custom Printed Circuit Board (PCB) implementation of the IC clock module following the videos created  by **Ben Eater**. This repository contains the schematic diagrams, PCB layout files, and documentation required to build a permanent, reliable hardware clock instead of relying on standard breadboard wiring.
 
@@ -29,24 +43,40 @@ A Custom Printed Circuit Board (PCB) implementation of the IC clock module follo
 This design transitions the original breadboard build layout onto a permanent PCB.
 
 - 120 AC -> 12 V AC power adapter
+- LM339
+- LM7805
+- LM317
+- 74LS90, 74LS92, 74LS86
 - 
 
 
 ---
 
 ## Repository Structure
+-- I was unable to find a way to have all the modules in one project in KiCad, but I found a way to keep them in the same structure.
+
+The different folder are a KiCad Project, they share the same PCB format in a 50x100 MM, and mounting holes of 40x90.
+
+The folder structure is:
+IC_CLOCK_7SEG 
+IC_CLOCK_CTL_339
+IC_CLOCK_LOGIC
+IC_CLOCK_POWER
+IC_CLOCK_TICK
 
 
----
 
 ## Production & Assembly Instructions
 
-1. **Manufacture the PCBs**: Download the zip directory inside the `hardware/gerbers/` folder. Upload it straight to any popular fabrication house (like JLCPCB, PCBWay, or OSH Park).
+1. **Manufacture the PCBs**: Download the zip directory inside the `GRB` folder inside of each of the project. Upload it straight to any popular fabrication house (like JLCPCB, PCBWay, or OSH Park).
 2. **Solder the Board**: Follow the component designations printed directly onto the board's silkscreen layer. Solder smaller passives (resistors, diodes) first, followed by IC sockets, and lastly buttons/potentiometers.
 3. **Power Up & Test**: 
-   - A
----
 
+
+ -Note : 
+   a)-Start with the Power Supply module: Validate is producing a 5V and 10V and the 60HZ 
+   B)-Continue with the IC_CLOCK TICK , and validate if you have 
+   
 ## Credits & References
 
 - This hardware architecture is based entirely on the legendary tutorial series by [Ben Eater](https://eater.net/ "Ben Eater Home"). Check out his [YouTube explanation video]
@@ -68,6 +98,10 @@ This project is open-source hardware. Feel free to modify, manufacture, or redis
 - Note his project is using a Cathode 7 segment display. I will have to make some changes for future
 - May using some different chips around the logic.
 - We are making modules and separating the project in multiple blocks in order to be able to reuse some.
+
+2026-09-16
+- Additional reorganization.
+-- Adding the Bottom control project IC_CLOCK_CTL_339
 
 
 Note: I'm new to KiCad and new to electronics , I'm using version 9.0 and using the project to learn new KiCad skills.
