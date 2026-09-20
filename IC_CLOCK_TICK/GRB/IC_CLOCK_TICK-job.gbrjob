@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8"
     },
-    "CreationDate": "2026-09-16T18:57:39-04:00"
+    "CreationDate": "2026-09-20T07:22:02-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "IC_CLOCK_TICK",
       "GUID": "49435f43-4c4f-4434-9b5f-5449434b2e6b",
-      "Revision": "0.2"
+      "Revision": "0.3"
     },
     "Size": {
       "X": 100.05,

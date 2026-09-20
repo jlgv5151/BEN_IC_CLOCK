@@ -10,7 +10,7 @@
 	(title_block
 		(title "IC_CLOCK_TICK")
 		(date "2026-09-14")
-		(rev "0.2")
+		(rev "0.3")
 		(comment 4 "JOSE GALAN")
 	)
 	(layers
@@ -688,6 +688,17 @@
 			(uuid "f3ebe7e5-778e-4abc-9f3e-5f58bc67807b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 		(locked yes)
@@ -932,7 +943,7 @@
 			(uuid "4f4e9f52-29a7-4ab6-b83a-f2bd89635fa6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x02_P2.54mm_Vertical.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5270,6 +5281,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 5Pin - 2.54mm.stp"
+			(offset
+				(xyz 5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 		(locked yes)
@@ -8053,6 +8075,17 @@
 			(uuid "785f525f-412b-4795-97a4-831df0c01422")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 		(locked yes)
@@ -8453,6 +8486,17 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+		(model "/Users/jlgv5151/Documents/KiCad/Libraries/3D_Models/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
+			(offset
+				(xyz 2.5 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -8868,6 +8912,17 @@
 			(uuid "3789cc47-1d4f-4d67-b804-aab0b21c962b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(locked yes)

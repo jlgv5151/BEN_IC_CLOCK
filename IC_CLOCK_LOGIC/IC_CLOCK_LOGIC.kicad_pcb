@@ -38,6 +38,7 @@
 		(41 "User.2" user)
 		(43 "User.3" user)
 		(45 "User.4" user)
+		(67 "User.15" user "PlaceBySch")
 	)
 	(setup
 		(pad_to_mask_clearance 0)

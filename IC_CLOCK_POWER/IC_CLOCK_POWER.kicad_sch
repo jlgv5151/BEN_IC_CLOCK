@@ -1008,36 +1008,32 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Variable"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Device:R_Potentiometer"
 			(pin_names
-				(offset 0)
+				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "R"
-				(at 2.54 -2.54 90)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "R_Variable"
-				(at -2.54 -1.27 90)
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at -1.778 0 90)
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1054,7 +1050,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Variable resistor"
+			(property "Description" "Potentiometer"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1063,7 +1059,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "R res resistor variable potentiometer rheostat"
+			(property "ki_keywords" "resistor variable"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1072,7 +1068,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "Potentiometer*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1081,10 +1077,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "R_Variable_0_1"
+			(symbol "R_Potentiometer_0_1"
 				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1095,7 +1091,19 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 1.524) (xy 2.54 2.54) (xy 1.524 2.54) (xy 2.54 2.54) (xy -2.032 -2.032)
+						(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
 					)
 					(stroke
 						(width 0)
@@ -1106,11 +1114,11 @@
 					)
 				)
 			)
-			(symbol "R_Variable_1_1"
+			(symbol "R_Potentiometer_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
-					(name "~"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1128,7 +1136,25 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "~"
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3006,6 +3032,10 @@
 		(uuid "f870cfeb-39b4-4a91-9f02-564ec6c8ae06")
 	)
 	(no_connect
+		(at 114.3 57.15)
+		(uuid "603dd131-a527-473c-b350-ea0448b4be37")
+	)
+	(no_connect
 		(at 30.48 41.91)
 		(uuid "8b8a7997-5cb2-4d3a-8e09-25cdcd38996c")
 	)
@@ -3701,7 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 63.5) (xy 110.49 60.96)
+			(xy 106.68 57.15) (xy 106.68 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3865,76 +3895,6 @@
 			(project "IC_CLOCK_POWER"
 				(path "/5e066d53-1ba4-4246-9683-66b64aadc766"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Variable")
-		(at 110.49 57.15 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02df2dce-efe7-4cd9-b586-d61c2be0344b")
-		(property "Reference" "R3"
-			(at 114.3 55.8799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5K"
-			(at 114.3 58.4199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 108.712 57.15 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 110.49 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Variable resistor"
-			(at 110.49 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ac1b6a62-99d4-40ca-9e38-65545f95a7d1")
-		)
-		(pin "1"
-			(uuid "1a49abc7-0af5-4e19-a21b-ba84f6481574")
-		)
-		(instances
-			(project "IC_CLOCK_POWER"
-				(path "/5e066d53-1ba4-4246-9683-66b64aadc766"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -4337,7 +4297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.5mm_Drill1.1mm"
+		(property "Footprint" "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 			(at 203.2 21.59 0)
 			(effects
 				(font
@@ -5724,7 +5684,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
+		(property "Footprint" "1_MY_LIBRARY:BarrelJack_Horizontal_mod"
 			(at 24.13 43.434 0)
 			(effects
 				(font
@@ -6073,13 +6033,14 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Params" "c=0.1u"
+		(property "Sim.Params" ""
 			(at 106.68 57.1499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
@@ -6442,7 +6403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.5mm_Drill1.1mm"
+		(property "Footprint" "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 			(at 219.71 21.59 0)
 			(effects
 				(font
@@ -6706,6 +6667,76 @@
 			(project "IC_CLOCK_POWER"
 				(path "/5e066d53-1ba4-4246-9683-66b64aadc766"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 110.49 57.15 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "714ade2b-4bd1-4ca6-856e-e3895d7ae6fa")
+		(property "Reference" "RV1"
+			(at 110.49 60.96 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k"
+			(at 109.982 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical"
+			(at 110.49 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 110.49 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7b44241b-d599-43bb-b560-a2698404acbf")
+		)
+		(pin "3"
+			(uuid "28faac6d-b527-4884-88ce-f952e6a4e027")
+		)
+		(pin "2"
+			(uuid "f046dd92-3b35-4f93-99ae-ca9b3904cd13")
+		)
+		(instances
+			(project "IC_CLOCK_POWER"
+				(path "/5e066d53-1ba4-4246-9683-66b64aadc766"
+					(reference "RV1")
 					(unit 1)
 				)
 			)
@@ -7000,7 +7031,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 110.49 63.5 0)
+		(at 106.68 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7009,7 +7040,7 @@
 		(fields_autoplaced yes)
 		(uuid "86ef0484-1089-4de3-9c8e-40fdab30a6ce")
 		(property "Reference" "#PWR021"
-			(at 110.49 69.85 0)
+			(at 106.68 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7018,7 +7049,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 68.58 0)
+			(at 106.68 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7026,7 +7057,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 63.5 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7035,7 +7066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 63.5 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7044,7 +7075,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 110.49 63.5 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7959,7 +7990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.5mm_Drill1.1mm"
+		(property "Footprint" "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 			(at 236.22 21.59 0)
 			(effects
 				(font
@@ -8121,7 +8152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.5mm_Drill1.1mm"
+		(property "Footprint" "1_MY_LIBRARY:JST_XH_B3B-XH-AM_1x03_P2.54mm_Vertical"
 			(at 187.96 21.59 0)
 			(effects
 				(font
@@ -8541,7 +8572,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x2_P2.5mm_Drill1.1mm"
+		(property "Footprint" "1_MY_LIBRARY:JST_XH_B2B-XH-AM_1x02_P2.54mm_Vertical"
 			(at 213.36 43.18 0)
 			(effects
 				(font
@@ -8766,7 +8797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1_MY_LIBRARY:Bridge_Rectifier_4EDIP"
+		(property "Footprint" "1_MY_LIBRARY:Diode_Bridge_DIP-4_W7.62mm_P5.08mm"
 			(at 52.07 43.815 0)
 			(effects
 				(font

@@ -80,7 +80,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "GRB/")
+			(outputdirectory "GBR/")
 		)
 	)
 	(net 0 "")
