@@ -1,11 +1,13 @@
-## BEN_IC_CLOCK
-Following Ben Eater  IC Clock
+## BIG BEN_IC_CLOCK
+
+I'm new to KiCad and new to electronics , I'm using version 9.0 and using the project to learn new KiCad skills.
+I have been following Ben Eater for a while in his Youtube tutorials.
 
 Please follow the project in his website https://eater.net
 He is providing a great kit for the project, with a series of videos with his magistral explanation.
 
 While I have been following his videos , I have been drawing the schematics in KiCad, at the moment he have not 
-Provided any squematics officially. So take the current design with e a grain of salt and test before you commit 
+Provided any esquematics officially. So take the current design with e a grain of salt and test before you commit 
 To start building 
 
 ## Electronics learning
@@ -62,11 +64,11 @@ Like Ben have been releasing each part like a month a part, I have been building
 The folder structure is:
 
 - IC_CLOCK_1HZ_LEDS	
-	Small PCB with the front legs that blink every second.
+	Small PCB with the front leds that blink every second.
 - IC_CLOCK_7SEG		
 	The Displays are large and Common Anode, the PCB allow to attach the Display and add all resistors and controller.
 - IC_CLOCK_AMPM_LEDS	
-	Small PCB with the front legs for AM/PM 
+	Small PCB with the front leds for AM/PM 
 - IC_CLOCK_CTL_339	
 	Small PCB with the Bottoms for reset Seconds, and set minutes and hours.
 - IC_CLOCK_LOGIC	
@@ -105,22 +107,22 @@ This project is open-source hardware. Feel free to modify, manufacture, or redis
 
 ## Modifications:
 
-#2026-08-29
+* 2026-08-29
 - I'm adding some large 7 segment displays requiring 10v. Need to change and modify the PowerSupply
 - Created a PCB to interface individually with each display.
 - Note his project is using a Cathode 7 segment display. I will have to make some changes for future
 - May using some different chips around the logic.
 - We are making modules and separating the project in multiple blocks in order to be able to reuse some.
 
-#2026-09-16
+* 2026-09-16
 - Additional reorganization.
 - Adding the Bottom control project IC_CLOCK_CTL_339
 
-@2026-09-20
+* 2026-09-20
 - Adding the rest of the PCBS
 - Fixing footprints 
 - Fixing schematics erros.
 
 
-Note: I'm new to KiCad and new to electronics , I'm using version 9.0 and using the project to learn new KiCad skills.
+Note: 
 
