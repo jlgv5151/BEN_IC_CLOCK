@@ -14,11 +14,11 @@ I have been using his project to learn KiCad and electronics, some of the key el
 - Building a simple linear power supply from 12 VAC transformer, using LM7805 and LM317
 - Be able to use the 60HZ or 50HZ from the AC line to create a 1 HZ square signal.
 - Use the LM339 to get a signal without noise using hysteresis.
-- How to use RC network.
-- How to use a resistor divider.
-- How to use the counters.
-- How to use the 7 segment display and the controller.
-- How to use a bottom de-bouncer using a comparator.
+- How to use RC network?
+- How to use a resistor divider?
+- How to use the counters?
+- How to use the 7 segment display and the controller?
+- How to use a bottom de-bouncer using a comparator?
 
 ## IC Clock (PCB Version)
 
@@ -34,7 +34,7 @@ A Custom Printed Circuit Board (PCB) implementation of the IC clock module follo
   - Selection using a switch for the frequency being use for the hour/minutes advance.
   - All modules are connecting using JST-XH connectors using 2.54 spacing
   - All board are same size and holes are positioned same place, so you can stack or include easy in any enclosure.
-
+  - I add also my own Fusion 360 case for the IC clock.
 
 ---
 
@@ -56,13 +56,20 @@ This design transitions the original breadboard build layout onto a permanent PC
 -- I was unable to find a way to have all the modules in one project in KiCad, but I found a way to keep them in the same structure.
 
 The different folder are a KiCad Project, they share the same PCB format in a 50x100 MM, and mounting holes of 40x90.
+Like Ben have been releasing each part like a month a part, I have been building each module individually. That provides a great reusability for each other projects. The size of the PCB also help with the pricing of the PCB.
+
 
 The folder structure is:
-IC_CLOCK_7SEG 
-IC_CLOCK_CTL_339
-IC_CLOCK_LOGIC
-IC_CLOCK_POWER
-IC_CLOCK_TICK
+
+IC_CLOCK_1HZ_LEDS	: Small PCB with the front legs that blink every second.
+IC_CLOCK_7SEG		: The Displays are large and Common Anode, the PCB allow to attach the Display and add all resistors and controller.
+IC_CLOCK_AMPM_LEDS	: Small PCB with the front legs for AM/PM 
+IC_CLOCK_CTL_339	: Small PCB with the Bottoms for reset Seconds, and set minutes and hours.
+IC_CLOCK_LOGIC		: All counters and logic for time	
+IC_CLOCK_POWER		: Power for 5v and 10v (require by the large Displays) and the 60Hz square signal from the AC line.
+IC_CLOCK_TICK		: Counters to set the seconds.
+	
+FUSION360		: Folder with the Steps files from Fusion360 for the case.
 
 
 
@@ -89,19 +96,23 @@ This project is open-source hardware. Feel free to modify, manufacture, or redis
 
 
 
-
 ## Modifications:
 
-2026-08-29
+#2026-08-29
 - I'm adding some large 7 segment displays requiring 10v. Need to change and modify the PowerSupply
 - Created a PCB to interface individually with each display.
 - Note his project is using a Cathode 7 segment display. I will have to make some changes for future
 - May using some different chips around the logic.
 - We are making modules and separating the project in multiple blocks in order to be able to reuse some.
 
-2026-09-16
+#2026-09-16
 - Additional reorganization.
--- Adding the Bottom control project IC_CLOCK_CTL_339
+- Adding the Bottom control project IC_CLOCK_CTL_339
+
+@2026-09-20
+- Adding the rest of the PCBS
+- Fixing footprints 
+- Fixing schematics erros.
 
 
 Note: I'm new to KiCad and new to electronics , I'm using version 9.0 and using the project to learn new KiCad skills.
