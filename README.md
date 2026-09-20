@@ -61,15 +61,22 @@ Like Ben have been releasing each part like a month a part, I have been building
 
 The folder structure is:
 
-IC_CLOCK_1HZ_LEDS	: Small PCB with the front legs that blink every second.
-IC_CLOCK_7SEG		: The Displays are large and Common Anode, the PCB allow to attach the Display and add all resistors and controller.
-IC_CLOCK_AMPM_LEDS	: Small PCB with the front legs for AM/PM 
-IC_CLOCK_CTL_339	: Small PCB with the Bottoms for reset Seconds, and set minutes and hours.
-IC_CLOCK_LOGIC		: All counters and logic for time	
-IC_CLOCK_POWER		: Power for 5v and 10v (require by the large Displays) and the 60Hz square signal from the AC line.
-IC_CLOCK_TICK		: Counters to set the seconds.
-	
-FUSION360		: Folder with the Steps files from Fusion360 for the case.
+- IC_CLOCK_1HZ_LEDS	
+	Small PCB with the front legs that blink every second.
+- IC_CLOCK_7SEG		
+	The Displays are large and Common Anode, the PCB allow to attach the Display and add all resistors and controller.
+- IC_CLOCK_AMPM_LEDS	
+	Small PCB with the front legs for AM/PM 
+- IC_CLOCK_CTL_339	
+	Small PCB with the Bottoms for reset Seconds, and set minutes and hours.
+- IC_CLOCK_LOGIC	
+	All counters and logic for time	
+- IC_CLOCK_POWER	
+	Power for 5v and 10v (require by the large Displays) and the 60Hz square signal from the AC line.
+- IC_CLOCK_TICK		
+	Counters to set the seconds.	
+- FUSION360		
+	Folder with the Steps files from Fusion360 for the case.
 
 
 
