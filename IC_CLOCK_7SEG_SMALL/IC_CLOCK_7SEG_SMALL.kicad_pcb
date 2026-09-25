@@ -8,8 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "IC_CLOCK_7SEGMENT")
-		(date "2026-09-14")
+		(title "IC_CLOCK_7SEGMENT_SMALL")
 		(rev "0.15")
 		(comment 4 "JOSE GALAN")
 	)
@@ -1908,6 +1907,7 @@
 		(property "Reference" "REF**"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b66ae65c-838c-4597-b60f-6ccbf927c7c8")
 			(effects
 				(font
@@ -1919,6 +1919,7 @@
 		(property "Value" "MountingHole_2.2mm_M2"
 			(at 0 3.15 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "10434dd3-5266-41dc-a7e2-00d56251f2b6")
 			(effects
 				(font
@@ -2696,6 +2697,7 @@
 		(property "Reference" "REF**"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a8fc7150-3530-4f08-94dc-ed9611aa4781")
 			(effects
 				(font
@@ -2707,6 +2709,7 @@
 		(property "Value" "MountingHole_2.2mm_M2"
 			(at 0 3.15 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d17d78de-5a1e-40f7-8f4c-310585739aa7")
 			(effects
 				(font
@@ -2792,6 +2795,7 @@
 		(property "Reference" "REF**"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "474b271e-b4fa-41f2-ab2c-06f1bdee3061")
 			(effects
 				(font
@@ -2803,6 +2807,7 @@
 		(property "Value" "MountingHole_2.2mm_M2"
 			(at 0 3.15 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "495cfdd4-9563-45f5-8a22-613a0ccf1e90")
 			(effects
 				(font
@@ -5647,6 +5652,7 @@
 		(property "Reference" "REF**"
 			(at 0 -3.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2c4ed46f-58ae-4417-814c-6ab9169c42ae")
 			(effects
 				(font
@@ -5658,6 +5664,7 @@
 		(property "Value" "MountingHole_2.2mm_M2"
 			(at 0 3.15 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "f291172e-d5a9-4e13-a59b-3d7669f4fc2a")
 			(effects
 				(font
@@ -26989,6 +26996,19 @@
 		(fill no)
 		(layer "User.15")
 		(uuid "fe08dc28-7a1c-4836-8a11-6a7ba5a8b10a")
+	)
+	(gr_text "${CURRENT_DATE}"
+		(at 224.55 193.9 0)
+		(layer "F.Cu")
+		(uuid "9d921ffa-df3f-404a-9093-f6528cb7bfbc")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
 	)
 	(gr_text "1H"
 		(at 21.7 62.6 0)
