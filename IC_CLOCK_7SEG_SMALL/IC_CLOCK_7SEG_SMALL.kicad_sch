@@ -4548,16 +4548,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 111.76) (xy 35.56 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "422ff3f7-a0a9-4264-adb0-074ec7963585")
-	)
-	(wire
-		(pts
 			(xy 111.76 87.63) (xy 114.3 87.63)
 		)
 		(stroke
@@ -6418,7 +6408,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 111.76) (xy 43.18 111.76)
+			(xy 46.99 111.76) (xy 40.64 111.76)
 		)
 		(stroke
 			(width 0)
@@ -11090,7 +11080,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 158.3533 25.4 0)
 			(effects
 				(font
@@ -11737,7 +11727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 158.3533 116.84 0)
 			(effects
 				(font
@@ -12439,7 +12429,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 158.3533 71.12 0)
 			(effects
 				(font
@@ -13919,7 +13909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 75.8033 71.12 0)
 			(effects
 				(font
@@ -14694,10 +14684,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "640ae12b-e7ef-45d8-a30d-ce0858380622")
 		(property "Reference" "U9"
-			(at 39.37 114.3 0)
+			(at 39.624 118.364 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15773,7 +15762,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 75.8033 116.84 0)
 			(effects
 				(font
@@ -17096,7 +17085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_MY_LIBRARY:TO-18_TO-206AA_5P8_ONS"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_HandSolder"
 			(at 194.31 31.75 0)
 			(effects
 				(font
@@ -17326,7 +17315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_MY_LIBRARY:TO-18_TO-206AA_5P8_ONS"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_HandSolder"
 			(at 220.98 31.75 0)
 			(effects
 				(font
@@ -18380,7 +18369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4543"
+		(property "Value" "CD4543"
 			(at 75.8033 25.4 0)
 			(effects
 				(font
@@ -18697,7 +18686,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 31.75 111.76 0)
+		(at 33.02 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18706,7 +18695,7 @@
 		(fields_autoplaced yes)
 		(uuid "b852bed6-8203-4d03-8f53-28d479d5f1aa")
 		(property "Reference" "#PWR043"
-			(at 31.75 118.11 0)
+			(at 33.02 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18715,7 +18704,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 116.84 0)
+			(at 33.02 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18723,7 +18712,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 111.76 0)
+			(at 33.02 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18732,7 +18721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 111.76 0)
+			(at 33.02 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18741,7 +18730,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 111.76 0)
+			(at 33.02 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19642,7 +19631,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 39.37 111.76 270)
+		(at 36.83 111.76 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19650,7 +19639,7 @@
 		(dnp no)
 		(uuid "d6415a36-2400-4f7b-b4f6-2709db4a77a3")
 		(property "Reference" "C11"
-			(at 39.37 107.696 90)
+			(at 36.83 107.696 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19658,7 +19647,7 @@
 			)
 		)
 		(property "Value" "0.1mF"
-			(at 39.624 115.062 90)
+			(at 41.656 114.046 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19666,7 +19655,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
-			(at 35.56 112.7252 0)
+			(at 33.02 112.7252 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19675,7 +19664,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 39.37 111.76 0)
+			(at 36.83 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19684,7 +19673,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 39.37 111.76 0)
+			(at 36.83 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21642,7 +21631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "1_MY_LIBRARY:TO-18_TO-206AA_5P8_ONS"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_HandSolder"
 			(at 194.31 66.04 0)
 			(effects
 				(font
