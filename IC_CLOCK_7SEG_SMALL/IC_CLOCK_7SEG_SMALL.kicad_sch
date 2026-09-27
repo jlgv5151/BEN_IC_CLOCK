@@ -4198,16 +4198,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 41.91) (xy 218.44 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ca310f0-68dc-4d01-8851-7f85484736f1")
-	)
-	(wire
-		(pts
 			(xy 129.54 20.32) (xy 129.54 30.48)
 		)
 		(stroke
@@ -4325,16 +4315,6 @@
 			(type default)
 		)
 		(uuid "2b00a686-b2bc-481b-a5d1-cd77a6428ccd")
-	)
-	(wire
-		(pts
-			(xy 217.17 27.94) (xy 217.17 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b1040ec-36e7-441d-b599-bbdc4e3fd37d")
 	)
 	(wire
 		(pts
@@ -4998,16 +4978,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 27.94) (xy 217.17 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70b14586-0ea5-49b9-bf2e-aa92c3aced6e")
-	)
-	(wire
-		(pts
 			(xy 152.4 19.05) (xy 156.21 19.05)
 		)
 		(stroke
@@ -5238,6 +5208,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 43.18) (xy 218.44 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82f79d6f-073d-4022-a523-41d8c59b774a")
+	)
+	(wire
+		(pts
 			(xy 29.21 125.73) (xy 31.75 125.73)
 		)
 		(stroke
@@ -5288,7 +5268,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 41.91) (xy 191.77 36.83)
+			(xy 191.77 41.91) (xy 191.77 43.18)
 		)
 		(stroke
 			(width 0)
@@ -13492,7 +13472,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 218.44 36.83 0)
+		(at 218.44 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13501,7 +13481,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f7be8a6-5a6b-42db-b178-b9216770de73")
 		(property "Reference" "#PWR054"
-			(at 218.44 43.18 0)
+			(at 218.44 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13510,7 +13490,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 41.91 0)
+			(at 218.44 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13518,7 +13498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 36.83 0)
+			(at 218.44 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13527,7 +13507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 36.83 0)
+			(at 218.44 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13536,7 +13516,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 36.83 0)
+			(at 218.44 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14004,7 +13984,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 191.77 36.83 0)
+		(at 191.77 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14013,7 +13993,7 @@
 		(fields_autoplaced yes)
 		(uuid "55de598d-113d-4f1b-b8e4-38cea12f49a3")
 		(property "Reference" "#PWR051"
-			(at 191.77 43.18 0)
+			(at 191.77 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14022,7 +14002,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 41.91 0)
+			(at 191.77 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14030,7 +14010,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 36.83 0)
+			(at 191.77 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14039,7 +14019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 36.83 0)
+			(at 191.77 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14048,7 +14028,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 191.77 36.83 0)
+			(at 191.77 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
