@@ -1,0 +1,289 @@
+[
+    {
+        "sheet_name": "Main Sheet",
+        "sheet_path": "/Users/jlgv5151/Documents/KiCad/Projects/BEN_IC_CLOCK/IC_CLOCK_LOGIC/IC_CLOCK_LOGIC.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR049",
+                "x_position": 179.07,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "J3",
+                "x_position": 241.3,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "U4",
+                "x_position": 130.81,
+                "y_position": 46.99,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG04",
+                "x_position": 35.56,
+                "y_position": 39.37,
+                "rotation": 90
+            },
+            {
+                "reference": "C9",
+                "x_position": 43.18,
+                "y_position": 25.4,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR07",
+                "x_position": 107.95,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR08",
+                "x_position": 147.32,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "J8",
+                "x_position": 194.31,
+                "y_position": 87.63,
+                "rotation": 90
+            },
+            {
+                "reference": "C8",
+                "x_position": 227.33,
+                "y_position": 27.94,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR04",
+                "x_position": 130.81,
+                "y_position": 21.59,
+                "rotation": 0
+            },
+            {
+                "reference": "C3",
+                "x_position": 143.51,
+                "y_position": 29.21,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR035",
+                "x_position": 214.63,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR024",
+                "x_position": 214.63,
+                "y_position": 20.32,
+                "rotation": 0
+            },
+            {
+                "reference": "J6",
+                "x_position": 241.3,
+                "y_position": 25.4,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR015",
+                "x_position": 91.44,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "J2",
+                "x_position": 241.3,
+                "y_position": 105.41,
+                "rotation": 0
+            },
+            {
+                "reference": "R15",
+                "x_position": 254,
+                "y_position": 48.26,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR027",
+                "x_position": 35.56,
+                "y_position": 22.86,
+                "rotation": 0
+            },
+            {
+                "reference": "U3",
+                "x_position": 91.44,
+                "y_position": 46.99,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR034",
+                "x_position": 175.26,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "J5",
+                "x_position": 241.3,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "J10",
+                "x_position": 130.81,
+                "y_position": 87.63,
+                "rotation": 90
+            },
+            {
+                "reference": "R14",
+                "x_position": 175.26,
+                "y_position": 24.13,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR025",
+                "x_position": 191.77,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR023",
+                "x_position": 175.26,
+                "y_position": 20.32,
+                "rotation": 0
+            },
+            {
+                "reference": "R3",
+                "x_position": 91.44,
+                "y_position": 25.4,
+                "rotation": 0
+            },
+            {
+                "reference": "C7",
+                "x_position": 187.96,
+                "y_position": 27.94,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR030",
+                "x_position": 35.56,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "U6",
+                "x_position": 214.63,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG03",
+                "x_position": 35.56,
+                "y_position": 25.4,
+                "rotation": 90
+            },
+            {
+                "reference": "J7",
+                "x_position": 38.1,
+                "y_position": 39.37,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR031",
+                "x_position": 257.81,
+                "y_position": 48.26,
+                "rotation": 90
+            },
+            {
+                "reference": "J4",
+                "x_position": 241.3,
+                "y_position": 66.04,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR026",
+                "x_position": 231.14,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR033",
+                "x_position": 260.35,
+                "y_position": 88.9,
+                "rotation": 90
+            },
+            {
+                "reference": "J1",
+                "x_position": 241.3,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR016",
+                "x_position": 130.81,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG02",
+                "x_position": 175.26,
+                "y_position": 30.48,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR03",
+                "x_position": 91.44,
+                "y_position": 21.59,
+                "rotation": 0
+            },
+            {
+                "reference": "R17",
+                "x_position": 256.54,
+                "y_position": 88.9,
+                "rotation": 90
+            },
+            {
+                "reference": "U5",
+                "x_position": 175.26,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "J9",
+                "x_position": 162.56,
+                "y_position": 87.63,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR050",
+                "x_position": 179.07,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR028",
+                "x_position": 46.99,
+                "y_position": 25.4,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG01",
+                "x_position": 91.44,
+                "y_position": 31.75,
+                "rotation": 90
+            },
+            {
+                "reference": "C2",
+                "x_position": 104.14,
+                "y_position": 29.21,
+                "rotation": 90
+            }
+        ],
+        "sheet_files": []
+    }
+]

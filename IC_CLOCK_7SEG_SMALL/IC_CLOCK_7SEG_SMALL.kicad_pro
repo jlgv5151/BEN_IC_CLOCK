@@ -519,7 +519,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "SVG/",
+      "plot": "GBR/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "IC_CLOCK_7SEG_SMALL.step",
