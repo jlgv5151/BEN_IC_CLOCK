@@ -10,7 +10,7 @@
 	(title_block
 		(title "IC_CLOCK_LOGIC")
 		(date "2026-09-16")
-		(rev "0.21")
+		(rev "2.11")
 		(comment 4 "JOSE GALAN")
 	)
 	(layers
@@ -118,9 +118,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "GBR/")
 		)
 	)
 	(net 0 "")
@@ -201,7 +201,7 @@
 		)
 		(property "Value" "74LS74"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "08ba1916-f797-4efb-97de-8086b58c9369")
 			(effects
 				(font
@@ -210,7 +210,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "74xx/74hc_hct74.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -222,7 +222,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dual D Flip-flop, Set & Reset"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -235,7 +235,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
-		(path "/6418696f-cb5d-4d9a-a210-0320040ee985")
+		(path "/874a8f33-6c6b-49e9-8707-e629505c6a3a")
 		(sheetname "/")
 		(sheetfile "IC_CLOCK_LOGIC_12HR.kicad_sch")
 		(attr through_hole)
@@ -547,7 +547,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C3"
-			(at 1.25 -2.5 270)
+			(at -2.555 0.304 0)
 			(layer "F.SilkS")
 			(uuid "f8450cd9-28ec-4068-8e76-35f3034d2ad3")
 			(effects
@@ -558,8 +558,8 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 1.25 2.5 270)
-			(layer "F.Fab")
+			(at 1.145 -2.496 270)
+			(layer "F.SilkS")
 			(uuid "4e9b05ba-fe86-472e-bdd5-fb3dc29bdf4b")
 			(effects
 				(font
@@ -568,7 +568,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -580,7 +580,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -710,7 +710,7 @@
 		(descr "JST XH series connector, B4B-XH-AM, with boss (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH vertical boss")
 		(property "Reference" "J11"
-			(at 3.75 -3.55 0)
+			(at 3.575 4.58 0)
 			(layer "F.SilkS")
 			(uuid "10228501-2734-4eb3-a62b-c846f0aa748b")
 			(effects
@@ -721,8 +721,8 @@
 			)
 		)
 		(property "Value" "AM-PM-LEDS"
-			(at 3.75 4.6 0)
-			(layer "F.Fab")
+			(at 3.275 -3.72 0)
+			(layer "F.SilkS")
 			(uuid "858213a2-18d1-4fab-a846-6803dc425c51")
 			(effects
 				(font
@@ -731,7 +731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -743,7 +743,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -751,6 +751,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74760e11-49f6-4b4f-ac30-c4c7a5749bf4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e163d5d-e0fc-432c-9e6f-0bd260fe4a50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a761ad75-ecab-4589-938a-7406d3391b0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfede18f-b318-4497-a7f3-36b8627783a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cee10c7-5316-45b0-b491-a5763120bf22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1934fedc-99fb-4ef0-a095-1916fe681092")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef206a52-90f5-4d15-bc31-a1748ad778f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fc270e1-cccc-4f28-8b30-a1649ca8bd47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e1bb3d3-03f3-48e5-844a-055956acbdc4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -978,15 +1095,15 @@
 			(uuid "1380530f-c843-49f3-9c86-db309c00c474")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -997,7 +1114,7 @@
 		(descr "JST XH series connector, B3B-XH-AM, with boss (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH vertical boss")
 		(property "Reference" "J10"
-			(at 2.5 -3.55 270)
+			(at 2.5 -3.55 90)
 			(layer "F.SilkS")
 			(uuid "c6697e5b-d77a-4c62-8591-4879f4c3cbf8")
 			(effects
@@ -1008,8 +1125,8 @@
 			)
 		)
 		(property "Value" "SECONDS"
-			(at 2.5 4.6 270)
-			(layer "F.Fab")
+			(at 2.5 4.6 90)
+			(layer "F.SilkS")
 			(uuid "93ddbb27-d09a-46cd-aaee-10d9665891a2")
 			(effects
 				(font
@@ -1018,8 +1135,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 270)
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f671cd11-dad1-4c5a-b550-4a7b53c9c5ef")
@@ -1030,14 +1147,131 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 0 0 270)
+		(property "Description" "CONN HEADER VERT 3POS 2MM"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a93fd7ec-afb7-49b9-8124-4fe586b0adf7")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1705-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eec21968-56e7-44f5-a1f8-b08d3403093c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B3B-PH-K-S(LF)(SN)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b49ccb4-61b4-4360-be0b-3fa467a8bf4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9e25b76-22ab-4c85-9c50-6da5922e442e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "642e0a5b-fffc-45f1-87c9-5aea29e1d891")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59f9fb69-7276-4ea9-bfe9-65c451d15d04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B3B-PH-K-S(LF)(SN)/455-1705-ND/926612"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acb1df57-f378-4323-95d8-a11bab773c1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 3POS 2MM"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a0a582c-5994-4fc8-8abf-d971ba14683c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd9eb1aa-598d-4564-adb6-f69a170fb465")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "006d60aa-3494-4464-860d-088069fbe4e0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1213,7 +1447,7 @@
 			(uuid "7bb25771-7d49-48c5-85fc-c1c4a4ed6940")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 2.7 270)
+			(at 2.5 2.7 90)
 			(layer "F.Fab")
 			(uuid "f1b75bfc-cadd-409a-a59c-92d402f56200")
 			(effects
@@ -1255,15 +1489,15 @@
 			(uuid "b4652675-11c2-48ac-807b-6c3ea7637ba6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -1286,7 +1520,7 @@
 		)
 		(property "Value" "10uF"
 			(at 1.25 3.75 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "9a14686a-2350-4891-9a8f-22591f811f13")
 			(effects
 				(font
@@ -1295,7 +1529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1307,7 +1541,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2632,6 +2866,7 @@
 		(property "Reference" "HOLE3"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "73449513-bc50-469e-8b7b-85df4e7a5b15")
 			(effects
 				(font
@@ -2737,7 +2972,7 @@
 		)
 		(property "Value" "74LS92"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "f9cd0fec-bdb0-4e04-ac7a-7025f035c10e")
 			(effects
 				(font
@@ -2746,7 +2981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS92"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2758,7 +2993,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Divide by 12 counter"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3083,7 +3318,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C9"
-			(at 1.25 -2.5 270)
+			(at 5.82 -0.025 0)
 			(layer "F.SilkS")
 			(uuid "cda4727b-168a-47ed-9622-f2d44f3819d7")
 			(effects
@@ -3095,7 +3330,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 270)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "1fa1facd-41ae-4fc3-8fd2-21bdecd6a5b7")
 			(effects
 				(font
@@ -3104,7 +3339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3116,7 +3351,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3258,7 +3493,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 270)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "d00169a5-12f8-42e5-bcf2-b3827c0679cf")
 			(effects
 				(font
@@ -3267,7 +3502,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3279,7 +3514,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3430,7 +3665,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3442,7 +3677,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diode"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3450,6 +3685,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "117efd7d-9c29-4101-b6ff-8c5748b4f279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6650e8e-b7c0-40c7-a7dc-620596d078f5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3700,6 +3961,7 @@
 		(property "Reference" "HOLE5"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "eafc95c0-cf1a-4d46-a7d8-0cc343458231")
 			(effects
 				(font
@@ -3805,7 +4067,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 270)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "542e5056-6953-4e08-a74d-90717faff7cb")
 			(effects
 				(font
@@ -3814,7 +4076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3826,7 +4088,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3956,7 +4218,7 @@
 		(descr "JST XH series connector, B3B-XH-AM, with boss (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH vertical boss")
 		(property "Reference" "J9"
-			(at 2.5 -3.55 270)
+			(at 2.5 -3.55 90)
 			(layer "F.SilkS")
 			(uuid "5e1fe357-4ab0-4fa7-8d10-3894957c5a46")
 			(effects
@@ -3967,8 +4229,8 @@
 			)
 		)
 		(property "Value" "CTRL"
-			(at 2.5 4.6 270)
-			(layer "F.Fab")
+			(at 2.5 4.6 90)
+			(layer "F.SilkS")
 			(uuid "dfaa66ab-0b20-4222-a4ff-b2fb2f09e84a")
 			(effects
 				(font
@@ -3977,8 +4239,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 270)
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f17442e5-5e02-4e23-b6bb-afe2fadc48f2")
@@ -3989,14 +4251,131 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 0 0 270)
+		(property "Description" "CONN HEADER VERT 3POS 2MM"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e9d99c74-0feb-4db6-bbd3-ac945a36ba73")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1705-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dba48cf9-0224-4205-acb4-61dae90cb7c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B3B-PH-K-S(LF)(SN)"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "521ffd8c-cb96-4739-bf70-2be06b98cf9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac8cb3d7-88e2-4ed8-b743-f11477d44aa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5241476e-70fd-4641-bb72-b1dc808aaca2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c32310bc-fbd5-4ff9-b3d7-d7097ec9f35a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B3B-PH-K-S(LF)(SN)/455-1705-ND/926612"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66b69ebe-1123-4cee-bdea-00f0a2f3e34b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 3POS 2MM"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3c2f1fb-2b10-49ff-acd6-052741a6b07c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a12db384-0cc6-4b13-88a2-de75a55905ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b460e017-b1d2-455f-a7fe-daecfc68a064")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4172,7 +4551,7 @@
 			(uuid "414760f5-a832-4086-a3ad-a5109ba49cc9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 2.7 270)
+			(at 2.5 2.7 90)
 			(layer "F.Fab")
 			(uuid "3ca06a7f-bfd3-42f9-b964-bc12b156e355")
 			(effects
@@ -4214,15 +4593,15 @@
 			(uuid "69c86fc9-9b10-46a1-9cfa-ac422926ac30")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 3Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -4245,7 +4624,7 @@
 		)
 		(property "Value" "74LS90"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "f33e73d9-a785-4f21-b602-1f2cf5619a73")
 			(effects
 				(font
@@ -4254,7 +4633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS90"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4266,7 +4645,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "BCD Counter ( div 2 & div 5 )"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4602,7 +4981,7 @@
 		)
 		(property "Value" "HIGHSECONDS"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "026fbfff-815b-47b2-bd55-fa0bad9c08a8")
 			(effects
 				(font
@@ -4611,7 +4990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4623,7 +5002,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4631,6 +5010,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ac79923-642d-4e59-9ef6-cad6038cdc90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80fc4025-cd9f-4e4b-bbf3-61f61f951e6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb875aa3-9e3f-4915-91f3-85c452fd40ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09c806be-0d61-46f5-9f33-90245ba56966")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a65d235-a536-48eb-9d88-12a0469606c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b6cb0b7-8ec1-4cd9-bb6e-4f5d282a040f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81462d2a-958e-4bce-b42d-d1a7f3f90c36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70941b19-e0a3-47b7-b74d-05ab78e28e49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eae5d83d-7a32-48ce-867e-2759e5f82f5b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4858,15 +5354,15 @@
 			(uuid "094e736e-7209-4339-be14-baf943546abc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -4889,7 +5385,7 @@
 		)
 		(property "Value" "74LS86"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "76ad39da-6590-45ac-a96e-1103c468eb90")
 			(effects
 				(font
@@ -4898,7 +5394,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "74xx/74ls86.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4910,7 +5406,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quad 2-input XOR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4923,7 +5419,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
-		(path "/965e9f7b-f468-40bd-aa68-1a4dd994bd20")
+		(path "/eecafcda-9289-4db4-84d1-bcc3ed1c9cdc")
 		(sheetname "/")
 		(sheetfile "IC_CLOCK_LOGIC_12HR.kicad_sch")
 		(attr through_hole)
@@ -5217,7 +5713,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C7"
-			(at 1.25 -2.5 90)
+			(at -2.466 0.137 180)
 			(layer "F.SilkS")
 			(uuid "1e5aa0f4-82ee-4174-b5a3-421717a880fc")
 			(effects
@@ -5229,7 +5725,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "6b3f9062-e41a-4faa-b256-e029ac304401")
 			(effects
 				(font
@@ -5238,7 +5734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5250,7 +5746,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5383,6 +5879,7 @@
 		(property "Reference" "HOLE4"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "368a3472-c374-4991-a065-bbf490c789d1")
 			(effects
 				(font
@@ -5488,7 +5985,7 @@
 		)
 		(property "Value" "LOWSECONDS"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "ad76c6fb-6fc7-49f3-8c3b-60a34a15e746")
 			(effects
 				(font
@@ -5497,7 +5994,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5509,7 +6006,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5517,6 +6014,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1524fd4-10a0-4851-909d-6b3df18e8dc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d116341a-ac22-444a-bec4-62af5c32f6ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f9272fa-dc8f-4fbb-b0a2-c6cb437732c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ed6608b-45ae-47fb-8b95-fef8c82ba65b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e4c04be-d3dc-4d52-af8d-87d29fcdcac4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f532c45-8870-4c14-b45c-64a95f7371e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7de84e0-4d5b-48b9-842d-97ec061d60a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16cb41b4-09f4-4651-a697-261f944ec2fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "248f5900-2b43-4f05-a75a-8d25420a9dd9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5744,15 +6358,15 @@
 			(uuid "d7e90015-097e-442b-bfa5-88f47e6e719b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -5775,7 +6389,7 @@
 		)
 		(property "Value" "1K"
 			(at 3.81 2.37 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "f7ac0965-1d5d-4900-ab7a-e5fd0cdc5c5e")
 			(effects
 				(font
@@ -5784,7 +6398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5796,7 +6410,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5976,9 +6590,9 @@
 				)
 			)
 		)
-		(property "Value" "B5B-XH-A_LF__SN_"
+		(property "Value" "SIGNALS"
 			(at 5 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "25afc8b3-854e-4dab-81e1-8c7b2b633a6c")
 			(effects
 				(font
@@ -5987,7 +6601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5999,7 +6613,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 5POS 2.5MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6007,6 +6621,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-2270-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34f91cf0-ad04-4bd3-8212-e8ebe4eec648")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B5B-XH-A(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cbf0073-13c9-47b7-94a9-2b4629538e0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0e79f81-6ef8-4e03-8c93-ca04a388d081")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45c0f253-403e-4656-a1e9-e077aa91b714")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c8a4088-5d9e-4084-8981-324f0387badc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B5B-XH-A(LF)(SN)/455-2270-ND/1530483"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4750a2cc-ac54-4ae1-ad9d-100cb84ea0f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 5POS 2.5MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c460cfe8-366a-4c85-8cca-a0d47047eb06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a527542-0e53-4a28-a20d-3cc7df743778")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "817c0308-0920-493a-bc7e-9c3176653e60")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6275,7 +7006,7 @@
 		)
 		(property "Value" "LOWHOURS"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "b112fd4c-4353-4b79-b2dd-d77c143b382e")
 			(effects
 				(font
@@ -6284,7 +7015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6296,7 +7027,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6304,6 +7035,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f43540f8-2129-413a-a63c-a51479de5560")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcf675c4-a5dc-4c5a-abe6-43c806dc9f26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fbbe9fc0-1f3c-44f3-a8c6-9f852ca0e818")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54dd13a7-1a94-4949-823d-1b5d2115cdc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b42306d8-3767-4c2d-806e-c9a050d2b4a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abb1d712-4d11-4470-b74a-365d09cd53d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "045aee4d-694a-4f15-8149-0900da6a5d86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8f5be9e-43ab-4951-a1d2-8c92c3c0943c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0174b8f-059b-44ec-9a5c-612985b2e5c5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6531,15 +7379,15 @@
 			(uuid "cccfb294-920a-4a8f-985a-2bb1cc87b903")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -6562,7 +7410,7 @@
 		)
 		(property "Value" "HIGHHOURS"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "ddded306-9ed5-461e-bf36-1902c2c42564")
 			(effects
 				(font
@@ -6571,7 +7419,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6583,7 +7431,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6591,6 +7439,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e2e79f0-a6c7-45df-921e-820d0203feb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b063c12c-5fa5-4e19-b7f1-18e22c32a690")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1038f771-f291-4614-b8da-dad2d1307275")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5daabff-841b-4dfb-b7f2-8683ee703fd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6a21edd-0f30-44d8-8cd1-f2af79d7a999")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f70f319e-01fe-4ca1-8cfd-9ff52e7ffd45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66264275-0c8d-4b4a-9f1e-0531654073c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6302ed6f-f4c9-4a3c-a829-ad90e28556c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68286686-d7a7-4e38-86d0-6d30a483b9f6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6818,15 +7783,15 @@
 			(uuid "24d8bc24-4da8-43cd-8f72-ed3cfd20232e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -6840,6 +7805,7 @@
 		(property "Reference" "HOLE8"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7e7a47b0-160b-41b5-93d8-b405e6e37f7e")
 			(effects
 				(font
@@ -6936,6 +7902,7 @@
 		(property "Reference" "HOLE1"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "239e6bb2-c110-40a9-987a-61a327ac6365")
 			(effects
 				(font
@@ -7041,7 +8008,7 @@
 		)
 		(property "Value" "LOWMINUTES"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "432bc1ab-e40e-42a5-956c-f30f6c52dc65")
 			(effects
 				(font
@@ -7050,7 +8017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7062,7 +8029,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7070,6 +8037,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2be00f32-a60b-453f-989a-878067e7f55d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3ebf23a-7019-458f-a1df-71e167df1712")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcd491dc-ff05-4438-8eb4-20588c9c1625")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "281b2d35-099d-44e3-bb21-d9533efb39eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5a85692-8084-4d6f-b5b7-5b951a958419")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22e891cf-239c-4485-a236-94d55340bf55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9436a8ac-9eb3-4154-a5c1-55def8e0bc8f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d942f2f1-44dd-4c63-a170-290ff8d0073a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cc4858b-2354-478c-83d5-84d60af65474")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7297,15 +8381,15 @@
 			(uuid "205d29c0-a472-4964-972f-de3513e126dd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -33398,7 +34482,7 @@
 		)
 		(property "Value" "HIGHMINUTES"
 			(at 3.75 4.6 180)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "3aac1e7a-9922-44f3-85ad-4d80605abcc7")
 			(effects
 				(font
@@ -33407,7 +34491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -33419,7 +34503,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER VERT 4POS 2MM"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -33427,6 +34511,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "455-1706-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "817c54a2-84e1-4d02-b184-fcade4ea1339")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "B4B-PH-K-S(LF)(SN)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dd2dc79-2034-488e-aa05-8baec38e4de3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Connectors, Interconnects"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eda8979a-357f-4f5d-84e7-598085696d83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Rectangular Connectors - Headers, Male Pins"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cd06902-6f53-427f-8289-4a5e0847b0ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2adcc098-583d-4680-b00d-aea40cd6c652")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/jst-sales-america-inc/B4B-PH-K-S(LF)(SN)/455-1706-ND/926613"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94c9552c-ae70-473d-9cb7-63cec9167a24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "CONN HEADER VERT 4POS 2MM"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71fde83b-73a4-4e60-8abd-069b004befe5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2b77cbc-d8d4-4420-8a4e-5ccf7f6d4c53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6aae603-c030-463b-b587-b9348b74f786")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -33654,15 +34855,15 @@
 			(uuid "080da128-b165-4d48-a309-e002307b27e3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical.step"
+		(model "${KICAD_MY_LIB_3D}/JST - XH - Thru (V) - 4Pin - 2.54mm.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.8 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -33683,9 +34884,9 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "POWER"
 			(at 1.25 4.6 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "0d74cae6-8c6a-4617-be79-0def22eed431")
 			(effects
 				(font
@@ -33694,7 +34895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33706,7 +34907,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33954,7 +35155,7 @@
 		)
 		(property "Value" "74LS90"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "254d9c40-46b6-4826-b3bc-9dccbc9ea9df")
 			(effects
 				(font
@@ -33963,7 +35164,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS90"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33975,7 +35176,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "BCD Counter ( div 2 & div 5 )"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34299,7 +35500,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C1"
-			(at 1.25 -2.5 0)
+			(at 5.281 -0.02 0)
 			(layer "F.SilkS")
 			(uuid "47bea29b-73fd-4f03-9034-480c29ee3187")
 			(effects
@@ -34310,8 +35511,8 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 1.25 2.5 0)
-			(layer "F.Fab")
+			(at 0.881 -2.32 0)
+			(layer "F.SilkS")
 			(uuid "d77e3708-b1b6-4978-954d-9fed928d9e40")
 			(effects
 				(font
@@ -34320,7 +35521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34332,7 +35533,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34473,8 +35674,8 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 3.81 2.37 180)
-			(layer "F.Fab")
+			(at 5.186755 -2.222107 180)
+			(layer "F.SilkS")
 			(uuid "e920fa6d-bc4f-494a-a158-7794d3c5ac3f")
 			(effects
 				(font
@@ -34483,7 +35684,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -34495,7 +35696,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -34677,7 +35878,7 @@
 		)
 		(property "Value" "74LS08"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "7077246e-ac1a-4f3c-852c-3dfb6572c160")
 			(effects
 				(font
@@ -34686,7 +35887,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS08"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34698,7 +35899,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quad And2"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35011,7 +36212,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C6"
-			(at 1.25 -2.5 270)
+			(at 5.02 -0.08 0)
 			(layer "F.SilkS")
 			(uuid "74b93437-ec51-43b0-9557-37991f186322")
 			(effects
@@ -35023,7 +36224,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 270)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "4aa64b42-5c2a-482e-8eb1-61fc420c41af")
 			(effects
 				(font
@@ -35032,7 +36233,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -35044,7 +36245,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -35186,7 +36387,7 @@
 		)
 		(property "Value" "74LS90"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "fc76c5b3-406c-48b8-829b-f442ce2687b0")
 			(effects
 				(font
@@ -35195,7 +36396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS90"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35207,7 +36408,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "BCD Counter ( div 2 & div 5 )"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35534,6 +36735,7 @@
 		(property "Reference" "HOLE7"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0d4658ba-f809-4fa2-b0ac-bdbec994510e")
 			(effects
 				(font
@@ -35639,7 +36841,7 @@
 		)
 		(property "Value" "74LS92"
 			(at 3.81 17.57 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "2b9f8657-81df-461d-a89a-f5e137fb548e")
 			(effects
 				(font
@@ -35648,7 +36850,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS92"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35660,7 +36862,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Divide by 12 counter"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35984,7 +37186,7 @@
 		(descr "C, Disc series, Radial, pin pitch=2.50mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C2"
-			(at 1.25 -2.5 90)
+			(at 5.3 -0.044 180)
 			(layer "F.SilkS")
 			(uuid "69d3ccd0-59a0-4c34-a419-49e8426a8ecc")
 			(effects
@@ -35996,7 +37198,7 @@
 		)
 		(property "Value" "0.1uF"
 			(at 1.25 2.5 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
 			(uuid "1fd6e390-7086-4257-8843-a507930657c4")
 			(effects
 				(font
@@ -36005,7 +37207,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36017,7 +37219,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36150,6 +37352,7 @@
 		(property "Reference" "HOLE6"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "49f22ee1-bc9d-4120-8b94-9510b974a8fe")
 			(effects
 				(font
@@ -36246,6 +37449,7 @@
 		(property "Reference" "HOLE2"
 			(at 0 -3.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "56a62f11-2eaa-4ca0-a277-d887869e7fea")
 			(effects
 				(font

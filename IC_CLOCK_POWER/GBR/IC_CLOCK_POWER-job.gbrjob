@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8"
     },
-    "CreationDate": "2026-09-16T18:52:57-04:00"
+    "CreationDate": "2026-10-26T19:04:23-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "IC_CLOCK_POWER",
       "GUID": "49435f43-4c4f-4434-9b5f-504f5745522e",
-      "Revision": "0.2"
+      "Revision": "2.11"
     },
     "Size": {
       "X": 100.05,

@@ -11183,46 +11183,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "0094569c-8f51-4fbb-b724-2cab1ed8c2d0")
+			(uuid "0094569c-8f51-4fbb-b724-2cab1ed8c2d1")
 		)
 		(pin "8"
-			(uuid "503f43bd-4ab1-4f52-a08e-c125e4773ef6")
+			(uuid "503f43bd-4ab1-4f52-a08e-c125e4773ef7")
 		)
 		(pin "14"
-			(uuid "e01e1d7d-e32b-47d1-8fee-e011f9a4a440")
+			(uuid "e01e1d7d-e32b-47d1-8fee-e011f9a4a441")
 		)
 		(pin "7"
-			(uuid "d3f9c829-689c-4bfb-9049-08f29a2f4f95")
+			(uuid "d3f9c829-689c-4bfb-9049-08f29a2f4f96")
 		)
 		(pin "3"
-			(uuid "904f4dc8-2159-422c-a6ee-487e7b8f1b0d")
+			(uuid "904f4dc8-2159-422c-a6ee-487e7b8f1b0e")
 		)
 		(pin "4"
-			(uuid "b3619f46-fc7c-41ad-a1e6-7ae1be03dc61")
+			(uuid "b3619f46-fc7c-41ad-a1e6-7ae1be03dc62")
 		)
 		(pin "1"
-			(uuid "e14fe65c-e9ba-4f52-8a0f-591271cb6a5f")
+			(uuid "e14fe65c-e9ba-4f52-8a0f-591271cb6a60")
 		)
 		(pin "5"
-			(uuid "3c034912-f30b-4ae3-8a99-c1ae3be336ad")
+			(uuid "3c034912-f30b-4ae3-8a99-c1ae3be336ae")
 		)
 		(pin "6"
-			(uuid "82ddf339-1bd2-439f-ab7e-09d7d51b9f61")
+			(uuid "82ddf339-1bd2-439f-ab7e-09d7d51b9f62")
 		)
 		(pin "12"
-			(uuid "fbacca88-6af5-4d7b-b3df-d5978c473c75")
+			(uuid "fbacca88-6af5-4d7b-b3df-d5978c473c76")
 		)
 		(pin "11"
-			(uuid "744059a6-ab34-4a14-bac5-e5ce80bc2c27")
+			(uuid "744059a6-ab34-4a14-bac5-e5ce80bc2c28")
 		)
 		(pin "10"
-			(uuid "84d2716d-7186-44a1-8f97-5d2fc14f15f5")
+			(uuid "84d2716d-7186-44a1-8f97-5d2fc14f15f6")
 		)
 		(pin "13"
-			(uuid "a14e249a-32e5-4c5a-96b7-c19b701b39cf")
+			(uuid "a14e249a-32e5-4c5a-96b7-c19b701b39d0")
 		)
 		(pin "9"
-			(uuid "736559ec-36ee-46d9-9e0a-7d036357c1b9")
+			(uuid "736559ec-36ee-46d9-9e0a-7d036357c1ba")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"
@@ -11720,46 +11720,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "7bd17217-ade8-4103-b757-ab91ba87f83e")
+			(uuid "7bd17217-ade8-4103-b757-ab91ba87f83f")
 		)
 		(pin "7"
-			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2707")
+			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2708")
 		)
 		(pin "12"
-			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e97")
+			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e98")
 		)
 		(pin "9"
-			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73a9")
+			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73aa")
 		)
 		(pin "10"
-			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a31")
+			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a32")
 		)
 		(pin "5"
-			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7994")
+			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7995")
 		)
 		(pin "4"
-			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdc")
+			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdd")
 		)
 		(pin "3"
-			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8c")
+			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8d")
 		)
 		(pin "2"
-			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fa9")
+			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894faa")
 		)
 		(pin "1"
-			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f99")
+			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f9a")
 		)
 		(pin "13"
-			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba0")
+			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba1")
 		)
 		(pin "11"
-			(uuid "b940075f-85a8-423c-8a47-3d981f283d24")
+			(uuid "b940075f-85a8-423c-8a47-3d981f283d25")
 		)
 		(pin "8"
-			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6a")
+			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6b")
 		)
 		(pin "6"
-			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8d")
+			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8e")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"
@@ -12462,46 +12462,46 @@
 			)
 		)
 		(pin "2"
-			(uuid "0094569c-8f51-4fbb-b724-2cab1ed8c2d0")
+			(uuid "0094569c-8f51-4fbb-b724-2cab1ed8c2d2")
 		)
 		(pin "8"
-			(uuid "503f43bd-4ab1-4f52-a08e-c125e4773ef6")
+			(uuid "503f43bd-4ab1-4f52-a08e-c125e4773ef8")
 		)
 		(pin "14"
-			(uuid "e01e1d7d-e32b-47d1-8fee-e011f9a4a440")
+			(uuid "e01e1d7d-e32b-47d1-8fee-e011f9a4a442")
 		)
 		(pin "7"
-			(uuid "d3f9c829-689c-4bfb-9049-08f29a2f4f95")
+			(uuid "d3f9c829-689c-4bfb-9049-08f29a2f4f97")
 		)
 		(pin "3"
-			(uuid "904f4dc8-2159-422c-a6ee-487e7b8f1b0d")
+			(uuid "904f4dc8-2159-422c-a6ee-487e7b8f1b0f")
 		)
 		(pin "4"
-			(uuid "b3619f46-fc7c-41ad-a1e6-7ae1be03dc61")
+			(uuid "b3619f46-fc7c-41ad-a1e6-7ae1be03dc63")
 		)
 		(pin "1"
-			(uuid "e14fe65c-e9ba-4f52-8a0f-591271cb6a5f")
+			(uuid "e14fe65c-e9ba-4f52-8a0f-591271cb6a61")
 		)
 		(pin "5"
-			(uuid "3c034912-f30b-4ae3-8a99-c1ae3be336ad")
+			(uuid "3c034912-f30b-4ae3-8a99-c1ae3be336af")
 		)
 		(pin "6"
-			(uuid "82ddf339-1bd2-439f-ab7e-09d7d51b9f61")
+			(uuid "82ddf339-1bd2-439f-ab7e-09d7d51b9f63")
 		)
 		(pin "12"
-			(uuid "fbacca88-6af5-4d7b-b3df-d5978c473c75")
+			(uuid "fbacca88-6af5-4d7b-b3df-d5978c473c77")
 		)
 		(pin "11"
-			(uuid "744059a6-ab34-4a14-bac5-e5ce80bc2c27")
+			(uuid "744059a6-ab34-4a14-bac5-e5ce80bc2c29")
 		)
 		(pin "10"
-			(uuid "84d2716d-7186-44a1-8f97-5d2fc14f15f5")
+			(uuid "84d2716d-7186-44a1-8f97-5d2fc14f15f7")
 		)
 		(pin "13"
-			(uuid "a14e249a-32e5-4c5a-96b7-c19b701b39cf")
+			(uuid "a14e249a-32e5-4c5a-96b7-c19b701b39d1")
 		)
 		(pin "9"
-			(uuid "736559ec-36ee-46d9-9e0a-7d036357c1b9")
+			(uuid "736559ec-36ee-46d9-9e0a-7d036357c1bb")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"
@@ -12995,20 +12995,19 @@
 		(dnp no)
 		(uuid "97903e36-8f0a-401c-8423-718ccbe2ac4d")
 		(property "Reference" "J3"
-			(at 49.53 49.53 90)
+			(at 55.372 47.752 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "B5B-XH-A_LF__SN_"
-			(at 49.53 46.99 90)
+		(property "Value" "SIGNALS"
+			(at 59.944 37.592 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "1_MY_LIBRARY:JST_XH_B5B-XH-A_1x05_P2.54mm_Vertical"
@@ -13173,7 +13172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "POWER"
 			(at 48.26 67.3101 0)
 			(effects
 				(font
@@ -13546,46 +13545,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "7bd17217-ade8-4103-b757-ab91ba87f83e")
+			(uuid "7bd17217-ade8-4103-b757-ab91ba87f840")
 		)
 		(pin "7"
-			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2707")
+			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2709")
 		)
 		(pin "12"
-			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e97")
+			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e99")
 		)
 		(pin "9"
-			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73a9")
+			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73ab")
 		)
 		(pin "10"
-			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a31")
+			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a33")
 		)
 		(pin "5"
-			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7994")
+			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7996")
 		)
 		(pin "4"
-			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdc")
+			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bde")
 		)
 		(pin "3"
-			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8c")
+			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8e")
 		)
 		(pin "2"
-			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fa9")
+			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fab")
 		)
 		(pin "1"
-			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f99")
+			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f9b")
 		)
 		(pin "13"
-			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba0")
+			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba2")
 		)
 		(pin "11"
-			(uuid "b940075f-85a8-423c-8a47-3d981f283d24")
+			(uuid "b940075f-85a8-423c-8a47-3d981f283d26")
 		)
 		(pin "8"
-			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6a")
+			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6c")
 		)
 		(pin "6"
-			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8d")
+			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8f")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"
@@ -14189,46 +14188,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "7bd17217-ade8-4103-b757-ab91ba87f83e")
+			(uuid "7bd17217-ade8-4103-b757-ab91ba87f841")
 		)
 		(pin "7"
-			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2707")
+			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb270a")
 		)
 		(pin "12"
-			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e97")
+			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e9a")
 		)
 		(pin "9"
-			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73a9")
+			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73ac")
 		)
 		(pin "10"
-			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a31")
+			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a34")
 		)
 		(pin "5"
-			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7994")
+			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7997")
 		)
 		(pin "4"
-			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdc")
+			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdf")
 		)
 		(pin "3"
-			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8c")
+			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8f")
 		)
 		(pin "2"
-			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fa9")
+			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fac")
 		)
 		(pin "1"
-			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f99")
+			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f9c")
 		)
 		(pin "13"
-			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba0")
+			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba3")
 		)
 		(pin "11"
-			(uuid "b940075f-85a8-423c-8a47-3d981f283d24")
+			(uuid "b940075f-85a8-423c-8a47-3d981f283d27")
 		)
 		(pin "8"
-			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6a")
+			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6d")
 		)
 		(pin "6"
-			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8d")
+			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc90")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"
@@ -14295,46 +14294,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "7bd17217-ade8-4103-b757-ab91ba87f83e")
+			(uuid "7bd17217-ade8-4103-b757-ab91ba87f842")
 		)
 		(pin "7"
-			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb2707")
+			(uuid "2bc5354c-0a56-483f-a89b-d5a7bddb270b")
 		)
 		(pin "12"
-			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e97")
+			(uuid "b61dd7c1-08d4-40be-8f2a-a3fefd6e6e9b")
 		)
 		(pin "9"
-			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73a9")
+			(uuid "a7b6bd92-587d-4e8c-ba49-fe6bf1da73ad")
 		)
 		(pin "10"
-			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a31")
+			(uuid "593cfd5b-6942-4775-bf1a-396b675d7a35")
 		)
 		(pin "5"
-			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7994")
+			(uuid "d1d5f254-46ab-48aa-a0c2-f520a66a7998")
 		)
 		(pin "4"
-			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91bdc")
+			(uuid "1250cbd4-bc4f-4dab-813e-8a831dd91be0")
 		)
 		(pin "3"
-			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a8c")
+			(uuid "90fc3bfc-d274-4e4b-91e9-71a08a412a90")
 		)
 		(pin "2"
-			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fa9")
+			(uuid "8fa6b93d-4d6e-4d02-b1d9-c09237894fad")
 		)
 		(pin "1"
-			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f99")
+			(uuid "8b1aeb3b-1022-4d17-a035-5632deb42f9d")
 		)
 		(pin "13"
-			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba0")
+			(uuid "8e4e4d9a-113e-442d-ac0f-0212cdc48ba4")
 		)
 		(pin "11"
-			(uuid "b940075f-85a8-423c-8a47-3d981f283d24")
+			(uuid "b940075f-85a8-423c-8a47-3d981f283d28")
 		)
 		(pin "8"
-			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6a")
+			(uuid "ef8ee4a0-f24a-4253-8ec7-337394a00d6e")
 		)
 		(pin "6"
-			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc8d")
+			(uuid "1bb4317f-6f9e-43dd-a9cd-814f2788dc91")
 		)
 		(instances
 			(project "IC_CLOCK_LOGIC_12HR"

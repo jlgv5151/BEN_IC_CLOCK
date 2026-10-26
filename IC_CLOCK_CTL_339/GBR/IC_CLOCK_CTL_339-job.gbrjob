@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8"
     },
-    "CreationDate": "2026-09-27T20:35:01-04:00"
+    "CreationDate": "2026-10-26T19:40:32-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "IC_CLOCK_CTL_339",
       "GUID": "49435f43-4c4f-4434-9b5f-43544c5f3333",
-      "Revision": "0.3"
+      "Revision": "2.11"
     },
     "Size": {
       "X": 100.05,

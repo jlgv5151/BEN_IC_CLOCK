@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8"
     },
-    "CreationDate": "2026-09-28T20:26:35-04:00"
+    "CreationDate": "2026-10-26T19:41:49-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "IC_CLOCK_AMPM_LEDS",
       "GUID": "49435f43-4c4f-4434-9b5f-414d504d5f4c",
-      "Revision": "0.1"
+      "Revision": "2.11"
     },
     "Size": {
       "X": 70.05,
@@ -24,10 +24,10 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.2,
-      "PadToTrack": 0.2,
-      "TrackToTrack": 0.2,
-      "MinLineWidth": 0.4,
+      "PadToPad": 0.3,
+      "PadToTrack": 0.3,
+      "TrackToTrack": 0.4,
+      "MinLineWidth": 0.6,
       "TrackToRegion": 0.5,
       "RegionToRegion": 0.5
     }

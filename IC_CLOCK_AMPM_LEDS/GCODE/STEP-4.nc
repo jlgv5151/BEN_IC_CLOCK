@@ -1,0 +1,44 @@
+%
+; 3-Axis
+; Material: PCB
+; Stock Size: 100(X) * 70(Y) * 1.5(Z) mm
+
+; Tool List
+; T1-0.7*10mm Drill 
+
+; Path List
+; [T1]4-DRILL-000-950MM
+
+G90 G21
+
+; T1-0.7*10mm Drill
+
+T1 M6
+G0 X46.5 Y25.4
+S10000 M3
+G0 Z3
+G0 Z3
+G1 Z-0.85 F200
+G1 Z-1.7 F200
+G0 Z3
+G0 X49.04 Y25.4
+G0 Z3
+G0 Z3
+G1 Z-0.85 F200
+G1 Z-1.7 F200
+G0 Z3
+G0 X51.58 Y25.4
+G0 Z3
+G0 Z3
+G1 Z-0.85 F200
+G1 Z-1.7 F200
+G0 Z3
+G0 X54.12 Y25.4
+G0 Z3
+G0 Z3
+G1 Z-0.85 F200
+G1 Z-1.7 F200
+G0 Z3
+M05
+G28
+M02

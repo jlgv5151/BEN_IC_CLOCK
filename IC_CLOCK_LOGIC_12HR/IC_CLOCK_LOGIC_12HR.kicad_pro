@@ -575,10 +575,10 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "GBR/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "IC_CLOCK_LOGIC_12HR.step",
       "svg": "",
       "vrml": ""
     },

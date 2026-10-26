@@ -530,7 +530,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "GRB/",
+      "plot": "GBR/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "IC_CLOCK_TICK.step",
