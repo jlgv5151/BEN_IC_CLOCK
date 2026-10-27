@@ -120,7 +120,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/Users/jlgv5151/Documents/KiCad/Projects/BEN_IC_CLOCK/IC_CLOCK_AMPM_LEDS/GBR/")
+			(outputdirectory "GBR/")
 		)
 	)
 	(net 0 "")
