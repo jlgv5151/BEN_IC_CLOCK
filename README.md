@@ -7,7 +7,7 @@ Please follow the project in his website https://eater.net
 He is providing a great kit for the project, with a series of videos with his magistral explanation.
 
 While I have been following his videos , I have been drawing the schematics in KiCad, at the moment he have not 
-Provided any esquematics officially. So take the current design with e a grain of salt and test before you commit 
+Provided any squematics officially. So take the current design with e a grain of salt and test before you commit 
 To start building 
 
 ## Electronics learning
@@ -37,6 +37,10 @@ A Custom Printed Circuit Board (PCB) implementation of the IC clock module follo
   - All modules are connecting using JST-XH connectors using 2.54 spacing
   - All board are same size and holes are positioned same place, so you can stack or include easy in any enclosure.
   - I add also my own Fusion 360 case for the IC clock.
+  - I'm using the CD4543 in order to have a solution for Anode bigger displays, but will also work cathode 7 segment.
+  - I did feed the LM7805 from the 10v of the LM317, the LM7805 is working a little better and output cleaning.
+  - I added PM/AM leds and also blinking LEDS for seconds driven by small transistors.
+
 
 ---
 
@@ -48,8 +52,7 @@ This design transitions the original breadboard build layout onto a permanent PC
 - LM339
 - LM7805
 - LM317
-- 74LS90, 74LS92, 74LS86
-- 
+- 74LS90, 74LS92, 74LS86, 74LS08, 74LS74, 74LS283,74LS85,CD4543
 
 
 ---
@@ -123,6 +126,12 @@ This project is open-source hardware. Feel free to modify, manufacture, or redis
 - Fixing footprints 
 - Fixing schematics erros.
 
+* 2026-10-20
+- Bench test all circuits. Fix bugs, correct them,
+
+* 2026-11-26
+- Working Clock and tested for weeks.
 
 Note: 
+
 
