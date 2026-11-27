@@ -524,7 +524,7 @@
       "plot": "GBR/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "IC_CLOCK_CTL_339.step",
       "svg": "",
       "vrml": ""
     },

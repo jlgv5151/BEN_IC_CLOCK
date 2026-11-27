@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8"
     },
-    "CreationDate": "2026-11-14T21:06:55-05:00"
+    "CreationDate": "2026-11-26T14:10:16-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "IC_CLOCK_LOGIC_12HR",
       "GUID": "49435f43-4c4f-4434-9b5f-4c4f4749435f",
-      "Revision": "2.12"
+      "Revision": "2.31"
     },
     "Size": {
       "X": 100.05,
@@ -24,8 +24,8 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.3,
-      "PadToTrack": 0.3,
+      "PadToPad": 0.25,
+      "PadToTrack": 0.25,
       "TrackToTrack": 0.4,
       "MinLineWidth": 0.4,
       "TrackToRegion": 0.5,
