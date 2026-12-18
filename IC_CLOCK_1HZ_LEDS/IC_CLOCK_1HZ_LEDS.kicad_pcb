@@ -10,7 +10,8 @@
 	(title_block
 		(title "IC_CLOCK_1HZ_LEDS")
 		(date "2026-10-10")
-		(rev "2.11")
+		(rev "2.12")
+		(comment 3 "Update Resistor Values")
 		(comment 4 "JOSE GALAN")
 	)
 	(layers
@@ -161,7 +162,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://my.centralsemi.com/get_document.php?cmp=1&mergetype=pd&mergepath=pd&pdf_id=2N2219-19A.PDF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -173,7 +174,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TRANS NPN 40V 0.8A TO-39"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -181,6 +182,123 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digi-Key_PN" "2N2219ACS-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dcdb5aa-a31a-420c-877b-44c79d8b0afe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "2N2219A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b17bf57-b13f-4f7f-841b-cb648d41900d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Category" "Discrete Semiconductor Products"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c5b3493-61df-46d9-88dc-89cb3ef2c2d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Family" "Transistors - Bipolar (BJT) - Single"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4594b30f-c0b3-4306-9fc9-e569f6de1eb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Datasheet_Link" "https://my.centralsemi.com/get_document.php?cmp=1&mergetype=pd&mergepath=pd&pdf_id=2N2219-19A.PDF"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "809e08a4-238d-49ac-a409-5f8268133d75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_Detail_Page" "/product-detail/en/central-semiconductor-corp/2N2219A/2N2219ACS-ND/5118734"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d718acd7-03dc-4f37-bc4d-f28a270e2884")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description_1" "TRANS NPN 40V 0.8A TO-39"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7cd399c-08bf-474c-855c-3a4cc8e2c5ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Central Semiconductor Corp"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae076214-4455-492b-b900-40cde1741762")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Active"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7f4da0e-08e3-493c-b499-f44282a1f0b8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -379,7 +497,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "47k"
 			(at 2.76 2.17 0)
 			(layer "F.SilkS")
 			(uuid "799ed21d-7c3f-41a7-99b8-e45e16b4ace0")
@@ -1034,7 +1152,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "4.7k"
 			(at 2.54 1.92 90)
 			(layer "F.SilkS")
 			(uuid "8c3d81ad-eaf0-4eea-8a02-9ef8a3a956a4")
@@ -1620,7 +1738,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "4.7k"
 			(at 2.77 -2.2 90)
 			(layer "F.SilkS")
 			(uuid "ac148114-a281-4c6e-8491-3da3723ae223")

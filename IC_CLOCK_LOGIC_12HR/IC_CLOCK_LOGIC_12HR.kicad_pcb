@@ -9,8 +9,9 @@
 	(paper "A4")
 	(title_block
 		(title "IC_CLOCK_LOGIC_12HR")
-		(date "2026-11-19")
-		(rev "2.31")
+		(date "2026-12-15")
+		(rev "2.32")
+		(comment 3 "Adding LowFilter to FlipFlop, adding cap to main clk")
 		(comment 4 "JOSE GALAN")
 	)
 	(layers
